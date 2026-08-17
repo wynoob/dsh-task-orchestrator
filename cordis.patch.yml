@@ -1,0 +1,6 @@
+# dsh-task-orchestrator bundle patch.
+# Installed through: dsh plugin --profile <name> add dsh-task-orchestrator
+# The CLI reconciles dsh.profile.bundles and merges this insert layer.
+- insert:
+    - id: task-orchestrator
+      name: 'dsh-task-orchestrator'
