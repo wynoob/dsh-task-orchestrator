@@ -53,7 +53,7 @@ dsh plugin --profile desktop add /path/to/dsh-task-orchestrator
 发布到 GitHub 后，可以直接按仓库地址安装：
 
 ```sh
-dsh plugin --profile desktop add "github:<your-name>/dsh-task-orchestrator#main"
+dsh plugin --profile desktop add "github:wynoob/dsh-task-orchestrator#main"
 ```
 
 > `dsh plugin` 底层转发给 pnpm，因此本地路径、`github:`、`file:`、`link:` 等包规格都支持。只有声明了 `dsh.bundle.patch` 的包才会成为 active profile layer。
